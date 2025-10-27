@@ -19,6 +19,7 @@ class MyApp extends StatelessWidget {
       theme: AppThemes.lightTheme,
       themeMode: ThemeMode.light,
       locale: const Locale("en"),
+      debugShowCheckedModeBanner: false,
       localizationsDelegates: AppLocalizations.localizationsDelegates,
       supportedLocales: AppLocalizations.supportedLocales,
       onGenerateRoute: Routing.generateRoute,

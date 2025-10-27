@@ -1,4 +1,3 @@
-import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:my_travaly_task/core/routing/defined_routes.dart';
 import 'package:my_travaly_task/core/routing/page_transitions.dart';
