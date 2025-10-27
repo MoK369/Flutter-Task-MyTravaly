@@ -1,4 +1,4 @@
-package com.example.my_travaly_task
+package com.main369.my_travaly_task
 
 import io.flutter.embedding.android.FlutterActivity
 
