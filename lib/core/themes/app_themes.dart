@@ -20,7 +20,7 @@ abstract class AppThemes {
       titleLarge: GoogleFonts.tajawal(
         color: AppColors.black,
         fontSize: 24,
-        fontWeight: FontWeight.w800,
+        fontWeight: FontWeight.w700,
       ),
       titleMedium: GoogleFonts.tajawal(
         color: AppColors.black,
@@ -54,7 +54,20 @@ abstract class AppThemes {
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadiusGeometry.circular(5),
         ),
-        padding: const EdgeInsets.symmetric(vertical: 4, horizontal: 16),
+        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 16),
+        textStyle: GoogleFonts.tajawal(
+          color: AppColors.white,
+          fontSize: 16,
+          fontWeight: FontWeight.w700,
+        ),
+      ),
+    ),
+    elevatedButtonTheme: ElevatedButtonThemeData(
+      style: ElevatedButton.styleFrom(
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadiusGeometry.circular(5),
+        ),
+        padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 16),
         textStyle: GoogleFonts.tajawal(
           color: AppColors.white,
           fontSize: 16,

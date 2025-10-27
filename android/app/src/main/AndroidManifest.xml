@@ -3,6 +3,9 @@
         android:label="my_travaly_task"
         android:name="${applicationName}"
         android:icon="@mipmap/launcher_icon">
+        <meta-data
+            android:name="com.google.android.gms.client_id"
+            android:value="27315052523-4lug5pegasm3dgtmupk57uiqneg59ubb.apps.googleusercontent.com"/>
         <activity
             android:name=".MainActivity"
             android:exported="true"
